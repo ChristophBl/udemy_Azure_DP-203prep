@@ -1,0 +1,31 @@
+# git projects:
+coursera_AI_Agents/
+
+
+# Environment files
+.env
+**/.env
+.venv
+**/.venv
+env/
+**/env/
+venv/
+**/venv/
+
+.info
+**/.info
+
+.idea
+**/.idea
+
+__pycache__/
+**/__pycache__/
+
+.ipynb_checkpoints
+**/.ipynb_checkpoints
+
+.keras
+**/.keras
+
+.vscode
+**/.vscode
